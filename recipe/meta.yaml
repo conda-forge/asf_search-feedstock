@@ -1,5 +1,5 @@
 {% set name = "asf_search" %}
-{% set version = "14.1.1" %}
+{% set version = "14.1.2" %}
 
 package:
   name: {{ name|lower }}-meta
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5ef8d3e28b18bcef83c70f2780adddd139f481c6cfaeab98ae8919ead1086a05
+  sha256: d4fa2c0827485da240b6f8a35a26f2def8c84681d21fff41460184790cdd1b51
 
 build:
   noarch: python
